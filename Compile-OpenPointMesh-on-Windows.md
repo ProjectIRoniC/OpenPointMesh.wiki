@@ -28,3 +28,6 @@
     `cmake .. -G “MSYS Makefiles”`
 
     `make`
+
+### Build Configuration Options
+See the [Build Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-Build-Configuration-Options) for more information on customizing your OpenPointMesh build.
