@@ -1,4 +1,4 @@
-This page contains information on build configuration options for OpenPointMesh. Typically these options are set when executing the `cmake ..` command. OpenPointMesh can be configured with default options by not adding any additional arguments, but these options can be overwritten by passing the following command line options to cmake at configure time. An example configuration command is: `cmake .. -DBUILD_SHARED_LIBS:BOOL=ON -DEP_LOG_INSTALL:BOOL=OFF`
+This page contains information on SuperBuild configuration options for OpenPointMesh. Typically these options are set when executing the `cmake ..` command. OpenPointMesh can be configured with default options by not adding any additional arguments, but these options can be overwritten by passing the following command line options to cmake at configure time. An example configuration command is: `cmake .. -DBUILD_SHARED_LIBS:BOOL=ON -DEP_LOG_INSTALL:BOOL=OFF`
 
 | Option  | Default Setting | Description | Notes |
 | ------- | --------------- | ----------- | ----- |
