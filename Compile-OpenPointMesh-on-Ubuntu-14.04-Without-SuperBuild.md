@@ -1,5 +1,7 @@
 These setup instructions are for building OpenPointMesh without using SuperBuild. For instructions on how to build with SuperBuild see [here](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Ubuntu-14.04).
 
+If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh Help](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compiling-OpenPointMesh-Help).
+
 -----
 
 ### Environment Setup
