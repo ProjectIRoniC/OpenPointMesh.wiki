@@ -1,5 +1,7 @@
 These setup instructions are for building OpenPointMesh without using SuperBuild. Currently there are no instructions on how to build with SuperBuild for Mac.
 
+If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh Help](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compiling-OpenPointMesh-Help).
+
 -----
 
 ### Environment Setup
