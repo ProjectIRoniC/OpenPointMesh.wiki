@@ -1,9 +1,15 @@
-# Environment Setup
-### Installation of MSYS2
+**SuperBuild is currently only available in the [SuperBuild branch](https://github.com/ProjectIRoniC/OpenPointMesh/tree/SuperBuild)**
+
+If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh Help](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compiling-OpenPointMesh-Help).
+
+-----
+
+### Environment Setup
+#### Installation of MSYS2
 1. Download MSYS2 [here](https://sourceforge.net/projects/msys2/files/latest/download)
 2. Perform one time MSYS2 setup instructions [here](https://msys2.github.io/)
 
-### Installation of cmake, git, mingw-w64, and mingw-w64 debugger for MSYS2
+#### Installation of cmake, git, mingw-w64, and mingw-w64 debugger for MSYS2
 1. Open the MSYS2 shell: either use the Windows Start menu or open the file ‪c:\msys64\msys2_shell.bat
 2. In the MSYS2 shell enter the command:
 
@@ -11,7 +17,7 @@
 
 3. After installation close the MSYS2 shell
 
-# Getting and Compiling the source code
+### Getting and Compiling the source code
 1. Open the mingw64 shell: either use the Windows Start menu or open the file c:/msys64/mingw64_shell.bat
 2. Enter the following commands in the mingw64 shell:
 
@@ -21,6 +27,8 @@
 
     `cd OpenPointMesh`
 
+    `git checkout SuperBuild`
+
     `mkdir build`
 
     `cd build`
@@ -29,5 +37,5 @@
 
     `make`
 
-### Build Configuration Options
+#### Build Configuration Options
 See the [Build Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-Build-Configuration-Options) for more information on customizing your OpenPointMesh build.
