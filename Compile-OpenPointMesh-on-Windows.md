@@ -1,5 +1,7 @@
 **SuperBuild is currently only available in the [SuperBuild branch](https://github.com/ProjectIRoniC/OpenPointMesh/tree/SuperBuild)**
 
+For more information on SuperBuild see the [SuperBuild FAQ](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/SuperBuild-FAQ).
+
 If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh Help](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compiling-OpenPointMesh-Help).
 
 -----
