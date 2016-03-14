@@ -1,5 +1,11 @@
-# Environment Setup
-### Installation of gcc/g++5, freeglut, cmake, git and python
+**SuperBuild is currently only available in the [SuperBuild branch](https://github.com/ProjectIRoniC/OpenPointMesh/tree/SuperBuild)**
+
+These setup instructions are for building OpenPointMesh using SuperBuild. For instructions on how to build without SuperBuild see [here](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Ubuntu-14.04-Without-SuperBuild).
+
+-----
+
+### Environment Setup
+#### Installation of gcc/g++5, freeglut, cmake, git and python
 1. Open the Terminal Emulator
 2. Enter the following commands:
 
@@ -15,13 +21,17 @@
 
     `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5`
 
-# Getting and Compiling the source code
+-----
+
+### Getting and Compiling the source code
 1. Open the Terminal Emulator
 2. Enter the following commands:
 
     `git clone git@github.com:ProjectIRoniC/OpenPointMesh.git`
 
     `cd OpenPointMesh`
+
+    `git checkout SuperBuild`
 
     `mkdir build`
 
@@ -31,5 +41,5 @@
 
     `make`
 
-### Build Configuration Options
+#### Build Configuration Options
 See the [Build Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-Build-Configuration-Options) for more information on customizing your OpenPointMesh build.
