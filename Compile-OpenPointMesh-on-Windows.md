@@ -37,5 +37,5 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
     `make`
 
-#### Build Configuration Options
-See the [Build Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-Build-Configuration-Options) for more information on customizing your OpenPointMesh build.
+#### SuperBuild Configuration Options
+See the [SuperBuild Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-SuperBuild-Configuration-Options) for more information on customizing your OpenPointMesh build.
