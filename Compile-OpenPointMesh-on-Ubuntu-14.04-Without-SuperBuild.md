@@ -23,7 +23,7 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
     `sudo apt-get install g++`
 
 #### Google Test 1.7.0 (GTest)
-#Steps
+#####Steps
 1. `sudo apt-get install libgtest-dev`
 2. `sudo apt-get install cmake`
 3. `cd /usr/src/gtest`
@@ -31,7 +31,7 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 5. `sudo make`
 6. `sudo cp *.a /usr/lib`
 
-#Explanation
+#####Explanation
 1. We download the libraries for Google Test
 2. Make sure cmake is installed, because we will use it to build the GTest libraries from source
 3. All the source files were downloaded to this location and need to be compiled to create the libraries
