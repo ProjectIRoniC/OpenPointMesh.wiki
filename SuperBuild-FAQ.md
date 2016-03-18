@@ -14,11 +14,11 @@ Instructions for building OpenPointMesh without using SuperBuild are currently a
 
 On default settings SuperBuild currently builds:
 - [Boost](http://www.boost.org/) 1.60
-- [bzip2](http://www.bzip.org/) 1.0.6
+- [BZip2](http://www.bzip.org/) 1.0.6
 - [Eigen](http://eigen.tuxfamily.org/) 3.2.7
 - [FLANN](http://www.cs.ubc.ca/research/flann/) master
 - [FontConfig](https://www.freedesktop.org/wiki/Software/fontconfig/) 2.11.1
-- [FreeType](http://www.freetype.org/) 2.6.3
+- [Freetype](http://www.freetype.org/) 2.6.3
 - [GraphViz](http://www.graphviz.org/) master
 - [JPEG](https://jpeg.org/) 8.4.0
 - [LCMS](http://www.littlecms.com/) 1.19
@@ -30,7 +30,7 @@ On default settings SuperBuild currently builds:
 - [Qt4](http://www.qt.io/) 4.8.6
 - [TIFF](http://www.remotesensing.org/libtiff/) 3.8.2
 - [VTK](http://www.vtk.org/) 6.3.0
-- [zlib](http://www.zlib.net/) 1.2.8
+- [ZLIB](http://www.zlib.net/) 1.2.8
 
 **Can I use SuperBuild to build dependencies from the latest sources?**
 
