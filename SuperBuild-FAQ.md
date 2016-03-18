@@ -48,6 +48,10 @@ And also edit the *ExternalProject_Add* configuration to look like this:
     GIT_REPOSITORY      ${${proj}_REPOSITORY}
     GIT_TAG             ${${proj}_GIT_TAG} 
 
+**Why do the `Find<package>.cmake` modules just call find_package() and pkg_check_modules()?**
+
+CMake ships with many `Find<package>.cmake` modules, but these generally only find libraries and include paths. Since we are building the dependencies, we can make use of the [CMake Package Configuration Files](https://cmake.org/cmake/help/v3.4/manual/cmake-packages.7.html#package-configuration-file) and [pkg-config Files](https://www.freedesktop.org/wiki/Software/pkg-config/) which will give us more information in the form of [Imported Targets](https://cmake.org/cmake/help/v3.4/manual/cmake-buildsystem.7.html#imported-targets). For example, when building static libraries we need the packages upstream to tell the packages downstream what other static libraries are needed at link time and include them where needed.
+
 **How much hard disk space does SuperBuild take up?**
 
 Depending on set [SuperBuild Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-SuperBuild-Configuration-Options) the compilation can take up 7+ GB of hard disk space.
