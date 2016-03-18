@@ -10,6 +10,10 @@ Instructions for building OpenPointMesh using SuperBuild are currently available
 
 Instructions for building OpenPointMesh without using SuperBuild are currently available for [Ubuntu 14.04](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Ubuntu-14.04-Without-SuperBuild) and [Mac 10.11 El Capitan](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Mac-10.11-El-Capitan-Without-SuperBuild).
 
+**Is SuperBuild configurable?**
+
+SuperBuild configuration options can be seen on the [SuperBuild Configuration Options Wiki Page](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-SuperBuild-Configuration-Options).
+
 **What are the dependencies built?**
 
 On default settings SuperBuild currently builds:
