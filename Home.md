@@ -1,4 +1,4 @@
-# Welcome to the OpenPointMesh wiki!
+# Welcome to the OpenPointMesh Wiki!
 
 ### Developer Documentation
 
