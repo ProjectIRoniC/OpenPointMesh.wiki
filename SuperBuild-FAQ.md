@@ -20,6 +20,7 @@ On default settings SuperBuild currently builds:
 - [Boost](http://www.boost.org/) 1.60
 - [BZip2](http://www.bzip.org/) 1.0.6
 - [Eigen](http://eigen.tuxfamily.org/) 3.2.7
+- [EXPAT] (http://expat.sourceforge.net/) 2.1.1
 - [FLANN](http://www.cs.ubc.ca/research/flann/) master
 - [FontConfig](https://www.freedesktop.org/wiki/Software/fontconfig/) 2.11.1
 - [Freetype](http://www.freetype.org/) 2.6.3
