@@ -1,8 +1,8 @@
-This page contains information on SuperBuild configuration options for OpenPointMesh. Typically these options are set when executing the `cmake ..` command. OpenPointMesh can be configured with default options by not adding any additional arguments, but these options can be overwritten by passing the following command line options to cmake at configure time. An example configuration command is: `cmake .. -DBUILD_SHARED_LIBS:BOOL=ON -DEP_LOG_INSTALL:BOOL=OFF`
+This page contains information on SuperBuild configuration options for OpenPointMesh. Typically these options are set when executing the `cmake ..` command. OpenPointMesh can be configured with default options by not adding any additional arguments, but these options can be overwritten by passing the following command line options to cmake at configure time. An example configuration command is: `cmake .. -DBUILD_SHARED_LIBS=ON -DEP_LOG_INSTALL=OFF`
 
 | Option  | Default Setting | Description | Notes |
 | ------- | --------------- | ----------- | ----- |
-| -D\<option\>:BOOL=\<value\> | | The template for turning configuration options on or off |
+| -D\<option\>=\<value\> | | The template for turning configuration options on or off |
 | \<value\> | | Should the option be used or not | Possible values: `ON` \| `TRUE` \| `YES` \| `OFF` \| `FALSE` \| `NO` |
 | CMAKE_INCLUDE_DIRECTORIES_BEFORE | ON | Set to prepend include directories | |
 | CMAKE_POSITION_INDEPENDENT_CODE | ON | Set to use Position Independent Code | |
