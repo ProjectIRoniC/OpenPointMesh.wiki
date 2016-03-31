@@ -1,0 +1,44 @@
+### Introduction
+Here you will find an explanation of how to build and run QTest within our project.
+ 
+**Requirements**: Qt has already been installed on your machine
+
+
+***
+
+**Initial Setup** (Linux)
+
+ `1. Clone OpenPointMesh project locally`
+ `2. cd qtest `
+ `3. mkdir build`
+ `4. cmake ..`
+ '5. make'
+ `6. ./build_output/OpenPointMeshTest`
+
+**Note**: 
+ If after step 4 you do see ui_*.h files in the build directory then you will need to run the following command on all ui files
+
+  uic ../src/<ui_file_name> -o ui_<ui_file_name>.h
+
+
+
+
+** Add a test **
+Only functions listed under the `private slot` section of the class will be considered test functions. If the test that you want to add falls under a category of tests already created you can add a `private slot` to the appropriate class. Otherwise you will need to do the following steps. 
+
+1. Add a class with the below skeleton. 
+
+    #include "qtestsuite.h"
+    #include <QtTest/QtTest>
+    #ifndef TST_CLASSNAME_H
+    #define TST_CLASSNAME_H
+    class tst_classname: public QTestSuite
+    {
+         Q_OBJECT
+    private slots:
+        void tst_something();
+    };
+    #endif
+
+2. Add .cpp file. Do not attempt to add implementation inside .h file. Current setup requires .cpp file in src directory
+3. rebuild project as describe in initial setup
