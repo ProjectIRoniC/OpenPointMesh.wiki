@@ -27,6 +27,7 @@ On default settings SuperBuild currently builds:
 - [GraphViz](http://www.graphviz.org/) master
 - [JPEG](https://jpeg.org/) 8.4.0
 - [LCMS](http://www.littlecms.com/) 1.19
+- [Libtool](https://www.gnu.org/software/libtool/) 2.2.10
 - [LibUSB](http://www.libusb.org/) master
 - [MNG](http://www.libpng.org/pub/mng/) 1.0.10
 - [Point Cloud Library](http://pointclouds.org/) 1.7.2
