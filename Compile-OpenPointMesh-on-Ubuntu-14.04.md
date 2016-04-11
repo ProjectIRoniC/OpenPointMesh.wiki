@@ -21,7 +21,7 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
     `sudo apt-get update`
 
-    `sudo apt-get install gcc-5 g++-5 freeglut3-dev cmake git python3-dev`
+    `sudo apt-get install gcc-5 g++-5 freeglut3-dev cmake git autoconf python3-dev`
 
     `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5`
 
