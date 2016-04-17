@@ -10,11 +10,10 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 2. Follow the instructions on the webpage for installation.
 
 #### Installation of Qt 4 Library for Ubuntu 
-1. Navigate to the [Qt download site](http://www.qt.io/download/).
-2. Choose licensing option according to your needs.
-3. Choose distribution options for the project.
-4. Choose Open Source usage options.
-5. Download the installation executable and follow the prompts for installation.
+1. Open the Terminal Emultor
+2. Enter the following command to install Qt4
+
+    `sudo apt-get install qt4-default libqt4-dev qtchooser qt4-designer`
 
 #### Installation of C++ 4.8.4 
 1. Open the Terminal Emulator
