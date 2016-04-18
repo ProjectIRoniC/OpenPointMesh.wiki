@@ -21,6 +21,12 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
     `sudo apt-get install g++`
 
+#### Installation of FreeGLUT 
+1. Open the Terminal Emulator
+2. Enter the following command to install C++:
+
+    `sudo apt-get install freeglut3-dev`
+
 #### Google Test 1.7.0 (GTest)
 #####Steps
 1. `sudo apt-get install libgtest-dev`
