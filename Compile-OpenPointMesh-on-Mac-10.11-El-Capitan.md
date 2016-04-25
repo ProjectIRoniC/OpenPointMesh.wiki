@@ -18,11 +18,11 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 #### Installation of Homebrew
 1. Navigate to the [Homebrew website](http://brew.sh/) and follow the setup instructions.
 
-#### Installation of cmake
+#### Installation of cmake, autoconf, automake, libtool
 1. Open the Terminal Emulator
 2. Enter the following commands:
 
-    `brew install cmake`
+    `brew install cmake autoconf automake libtool`
 
 -----
 
