@@ -22,7 +22,7 @@ On default settings SuperBuild currently builds:
 - [Eigen](http://eigen.tuxfamily.org/) 3.2.7
 - [EXPAT] (http://expat.sourceforge.net/) 2.1.1
 - [FLANN](http://www.cs.ubc.ca/research/flann/) master
-- [FontConfig](https://www.freedesktop.org/wiki/Software/fontconfig/) 2.11.1
+- [FontConfig](https://www.freedesktop.org/wiki/Software/fontconfig/) 2.8.0
 - [Freetype](http://www.freetype.org/) 2.6.3
 - [GraphViz](http://www.graphviz.org/) master
 - [JPEG](https://jpeg.org/) 8.4.0
@@ -30,7 +30,8 @@ On default settings SuperBuild currently builds:
 - [Libtool](https://www.gnu.org/software/libtool/) 2.2.10
 - [LibUSB](http://www.libusb.org/) master
 - [MNG](http://www.libpng.org/pub/mng/) 1.0.10
-- [Point Cloud Library](http://pointclouds.org/) 1.7.2
+- [OpenNI2](http://structure.io/openni) develop
+- [Point Cloud Library](http://pointclouds.org/) master
 - [PNG](http://www.libpng.org/pub/png/) 1.5.10
 - [Qhull](http://www.qhull.org/) master
 - [Qt4](http://www.qt.io/) 4.8.6
