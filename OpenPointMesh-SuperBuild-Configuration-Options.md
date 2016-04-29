@@ -14,4 +14,4 @@ This page contains information on SuperBuild configuration options for OpenPoint
 | EP_LOG_CONFIGURE | OFF | Wrap External Projects configure in script to log output | |
 | EP_LOG_BUILD | OFF | Wrap External Projects build in script to log output | |
 | EP_LOG_TEST | OFF | Wrap External Projects test in script to log output | |
-| EP_LOG_INSTALL | ON | Wrap External Projects install in script to log output | |
+| EP_LOG_INSTALL | OFF | Wrap External Projects install in script to log output | |
