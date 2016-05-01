@@ -4,7 +4,7 @@ This page contains information on SuperBuild configuration options for OpenPoint
 | ------- | --------------- | ----------- | ----- |
 | -D\<option\>:BOOL=\<value\> | | The template for turning configuration options on or off |
 | \<value\> | | Should the option be used or not | Possible values: `ON` \| `TRUE` \| `YES` \| `OFF` \| `FALSE` \| `NO` |
-| OpenPointMesh_SUPERBUILD | ON | Set to use SuperBuild, Disable to use System Libraries instead | |
+| OpenPointMesh_WITH_SUPERBUILD | ON | Set to use SuperBuild, Disable to use System Libraries instead | |
 | CMAKE_INCLUDE_DIRECTORIES_BEFORE | ON | Set to prepend include directories | |
 | CMAKE_POSITION_INDEPENDENT_CODE | ON | Set to use Position Independent Code | |
 | BUILD_SHARED_LIBS | ON | Build Shared Libraries | |
