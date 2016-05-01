@@ -1,5 +1,3 @@
-**SuperBuild is currently only available in the [SuperBuild branch](https://github.com/ProjectIRoniC/OpenPointMesh/tree/SuperBuild)**
-
 These setup instructions are for building OpenPointMesh using SuperBuild. For instructions on how to build without SuperBuild see [here](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Mac-10.11-El-Capitan-Without-SuperBuild).
 
 For more information on SuperBuild see the [SuperBuild FAQ](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/SuperBuild-FAQ).
@@ -33,8 +31,6 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
     `git clone git@github.com:ProjectIRoniC/OpenPointMesh.git`
 
     `cd OpenPointMesh`
-
-    `git checkout SuperBuild`
 
     `mkdir build`
 
