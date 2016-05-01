@@ -58,6 +58,6 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
      `cd build`
 
-     `cmake ..`
+     `cmake -DOpenPointMesh_SUPERBUILD:BOOL=OFF ..`
 
      `make`
