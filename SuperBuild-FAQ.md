@@ -4,7 +4,7 @@ SuperBuild is part of the OpenPointMesh build process that downloads and build t
 
 **How do I build OpenPointMesh using SuperBuild?**
 
-Instructions for building OpenPointMesh using SuperBuild are currently available for [Ubuntu 14.04](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Ubuntu-14.04) and [Windows](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Windows).
+Instructions for building OpenPointMesh using SuperBuild are currently available for [Ubuntu 14.04](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Ubuntu-14.04), [OS X El Capitan](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Mac-10.11-El-Capitan) and [Windows 10](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compile-OpenPointMesh-on-Windows).
 
 **Can I build OpenPointMesh without SuperBuild?**
 
@@ -16,7 +16,7 @@ SuperBuild configuration options can be seen on the [SuperBuild Configuration Op
 
 **What are the dependencies built?**
 
-On default settings SuperBuild currently builds:
+SuperBuild has the ability to compile:
 - [Boost](http://www.boost.org/) 1.60
 - [BZip2](http://www.bzip.org/) 1.0.6
 - [Eigen](http://eigen.tuxfamily.org/) 3.2.7
