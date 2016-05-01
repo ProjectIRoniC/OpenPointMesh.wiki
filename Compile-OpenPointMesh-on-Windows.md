@@ -13,7 +13,7 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 1. Open the MSYS2 shell: either use the Windows Start menu or open the file ‪c:\msys64\msys2_shell.bat
 2. In the MSYS2 shell enter the command:
 
-    `pacman -S base-devel git mingw-w64-x86_64-cmake mingw-w64-x86_64-toolchain mingw-w64-x86_64-freeglut mingw-w64-x86_64-python3`
+    `pacman -S base-devel git mingw-w64-x86_64-cmake mingw-w64-x86_64-toolchain mingw-w64-x86_64-freeglut`
 
 3. After installation close the MSYS2 shell
 
