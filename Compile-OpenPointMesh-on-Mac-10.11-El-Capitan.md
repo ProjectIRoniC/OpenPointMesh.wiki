@@ -10,9 +10,6 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 #### Installation of Xcode
 1. Install [Xcode from the Mac App Store](https://itunes.apple.com/au/app/xcode/id497799835?mt=12)
 
-#### Installation of Python 3
-1. Install [Python 3](https://www.python.org/downloads/) by downloading and running the installer
-
 #### Installation of Homebrew
 1. Navigate to the [Homebrew website](http://brew.sh/) and follow the setup instructions.
 
