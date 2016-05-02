@@ -7,7 +7,7 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 -----
 
 ### Environment Setup
-#### Installation of gcc/g++5, build-essential, freeglut, cmake, git, autoconf, libtool, and udev
+#### Installation of gcc/g++5, build-essential, freeglut, cmake, git, autoconf, libtool, gperf, and udev
 1. Open the Terminal Emulator
 2. Enter the following commands:
 
@@ -19,7 +19,7 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
     `sudo apt-get update`
 
-    `sudo apt-get install gcc-5 g++-5 build-essential freeglut3-dev libxmu-dev libxi-dev cmake git autoconf libtool libudev-dev`
+    `sudo apt-get install gcc-5 g++-5 build-essential freeglut3-dev libxmu-dev libxi-dev cmake git autoconf libtool gperf libudev-dev`
 
     `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5`
 
