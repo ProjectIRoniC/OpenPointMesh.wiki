@@ -61,3 +61,15 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
      `cmake -DOpenPointMesh_WITH_SUPERBUILD:BOOL=OFF ..`
 
      `make`
+
+#### Optional additional steps to compile viewer source code
+
+     `cd ../viewer`
+
+     `mkdir build`
+
+     `cd build`
+
+     `cmake ..`
+
+     `make`
