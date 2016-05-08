@@ -62,8 +62,6 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
      `make`
 
-#### Optional additional steps to compile viewer source code
-
      `cd ../viewer`
 
      `mkdir build`
