@@ -40,6 +40,16 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
     `cmake ..`
 
     `make`
+3. Optional additional steps to build viewer source code. NOTE that the viewer does NOT use SuperBuild. Enter the following commands:
 
+     `cd ../viewer`
+
+     `mkdir build`
+
+     `cd build`
+
+     `cmake ..`
+
+     `make`
 #### SuperBuild Configuration Options
 See the [SuperBuild Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-SuperBuild-Configuration-Options) for more information on customizing your OpenPointMesh build.
