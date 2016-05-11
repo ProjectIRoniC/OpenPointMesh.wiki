@@ -62,7 +62,8 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
      `make`
 
-3. Optional additional steps to build viewer source code. Enter the following commands:
+3. When `make` is finished, OpenPointMesh will be located in **build/bin**
+4. Optional additional steps to build viewer source code. Enter the following commands:
 
      `cd ../viewer`
 
