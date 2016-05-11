@@ -34,3 +34,5 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
     `cmake -DOpenPointMesh_WITH_SUPERBUILD:BOOL=OFF ..`
 
     `make`
+
+3. When `make` is finished, OpenPointMesh will be located in **build/bin**
