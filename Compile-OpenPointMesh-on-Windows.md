@@ -2,6 +2,9 @@ For more information on SuperBuild see the [SuperBuild FAQ](https://github.com/P
 
 If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh Help](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/Compiling-OpenPointMesh-Help).
 
+#### SuperBuild Configuration Options
+See the [SuperBuild Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-SuperBuild-Configuration-Options) for more information on customizing your OpenPointMesh build.
+
 -----
 
 ### Environment Setup
@@ -36,6 +39,3 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
     `make`
 
 3. When `make` is finished, OpenPointMesh will be located in **build/bin**
-
-#### SuperBuild Configuration Options
-See the [SuperBuild Configuration Options](https://github.com/ProjectIRoniC/OpenPointMesh/wiki/OpenPointMesh-SuperBuild-Configuration-Options) for more information on customizing your OpenPointMesh build.
