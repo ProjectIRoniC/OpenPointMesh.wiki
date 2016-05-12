@@ -27,7 +27,7 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
 #### Installation of FreeGLUT 
 1. Open the Terminal Emulator
-2. Enter the following command to install C++:
+2. Enter the following command to install FreeGLUT packages:
 
     `sudo apt-get install freeglut3-dev libxmu-dev libxi-dev`
 
