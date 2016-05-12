@@ -17,7 +17,11 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
 #### Installation of C++ 4.8.4 and CMake
 1. Open the Terminal Emulator
-2. Enter the following command to install C++:
+2. Enter the following commands to install C++ and CMake:
+
+    `sudo add-apt-repository ppa:george-edison55/cmake-3.x`
+
+    `sudo apt-get update`
 
     `sudo apt-get install g++ cmake`
 
