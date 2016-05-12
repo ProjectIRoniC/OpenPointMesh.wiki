@@ -15,11 +15,11 @@ If you run into problems compiling OpenPointMesh see [Compiling OpenPointMesh He
 
     `sudo apt-get install qt4-default libqt4-dev qtchooser qt4-designer`
 
-#### Installation of C++ 4.8.4 
+#### Installation of C++ 4.8.4 and CMake
 1. Open the Terminal Emulator
 2. Enter the following command to install C++:
 
-    `sudo apt-get install g++`
+    `sudo apt-get install g++ cmake`
 
 #### Installation of FreeGLUT 
 1. Open the Terminal Emulator
